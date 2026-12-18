@@ -1,18 +1,24 @@
-# Hola, soy Jerson · Hi, I'm Jerson
+![Jerson Foronda Giraldo — Full Stack Developer & Mechatronics Engineer](./banner.svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jerson%20Foronda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jerson-foronda-giraldo/)
 
 [Español](#español) · [English](#english)
 
 ## Español
 
+### 👋 Sobre mí
+
 Ingeniero Mecatrónico y desarrollador web Full Stack. Construyo interfaces web responsivas y accesibles, y aplicaciones con APIs, autenticación y persistencia de datos. Estoy abierto a oportunidades **Frontend, Backend y Full Stack**.
 
-### Tecnologías
+### 🛠️ Tecnologías
+
+![React, TypeScript, HTML, CSS, Tailwind CSS, Vite, Node.js, Express, MongoDB, PostgreSQL, Supabase y Git](https://skillicons.dev/icons?i=react,ts,html,css,tailwind,vite,nodejs,express,mongodb,postgres,supabase,git&perline=6)
 
 - **Frontend:** HTML semántico, CSS, React, TypeScript, Vite y Tailwind CSS
 - **Backend:** Node.js, Express, APIs REST, JWT y bcrypt
 - **Datos y seguridad:** MongoDB, Mongoose, PostgreSQL, Supabase Auth y Row Level Security (RLS)
 
-### Proyectos destacados
+### 🚀 Proyectos destacados
 
 #### [ESTRATEGICAMENTE — Marketing Insights](https://github.com/Giiraldo/project-estrategicamente)
 
@@ -28,11 +34,19 @@ Proyecto individual de TripleTen, independiente del anterior: landing page para 
 - **Stack:** React, TypeScript, Supabase Auth, PostgreSQL y RLS
 - [Código](https://github.com/Giiraldo/landingpage-estrategicamente) · Demo pública aún no disponible
 
+#### [Around the U.S. — API REST](https://github.com/Giiraldo/web_project_around_express)
+
+Backend de TripleTen con Express y MongoDB. Usa Mongoose para definir esquemas y validar datos.
+
+- **Stack:** Node.js, Express, MongoDB y Mongoose
+
 ### Contacto
 
 [LinkedIn](https://www.linkedin.com/in/jerson-foronda-giraldo/) · [GitHub](https://github.com/Giiraldo)
 
 ## English
+
+### 👋 About me
 
 Mechatronics Engineer and Full-Stack Web Developer. I build responsive, accessible web interfaces and applications with APIs, authentication, and data persistence. I am open to **Frontend, Backend, and Full-Stack** opportunities.
 
@@ -57,6 +71,12 @@ An individual TripleTen project, separate from the one above: a landing page for
 
 - **Stack:** React, TypeScript, Supabase Auth, PostgreSQL, and RLS
 - [Source](https://github.com/Giiraldo/landingpage-estrategicamente) · Public demo not available yet
+
+#### [Around the U.S. — REST API](https://github.com/Giiraldo/web_project_around_express)
+
+A TripleTen backend project built with Express and MongoDB. It uses Mongoose to define schemas and validate data.
+
+- **Stack:** Node.js, Express, MongoDB, and Mongoose
 
 ### Contact
 

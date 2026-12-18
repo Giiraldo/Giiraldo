@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title">
+  <title id="title">Jerson Foronda Giraldo — Full Stack Developer and Mechatronics Engineer</title>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#0b1224"/>
+      <stop offset="1" stop-color="#12344f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
+  <g fill="none" stroke="#58c9eb" stroke-width="2" opacity=".3">
+    <path d="M855 0v55l55 55h105l72 72h113M938 0v37l42 42h135l85 85M880 300v-39l70-70h89l72-72h89M986 300v-21l48-48h93l73-73"/>
+    <circle cx="910" cy="110" r="6" fill="#58c9eb"/>
+    <circle cx="950" cy="191" r="6" fill="#58c9eb"/>
+    <circle cx="1034" cy="231" r="6" fill="#58c9eb"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="72" y="87" fill="#72d8f2" font-size="23" font-weight="600" letter-spacing="4">FULL STACK DEVELOPER</text>
+    <text x="72" y="165" fill="#f5f9ff" font-size="58" font-weight="700">Jerson Foronda Giraldo</text>
+    <text x="72" y="221" fill="#c9dcec" font-size="27">Mechatronics Engineer · React · TypeScript · Node.js</text>
+  </g>
+</svg>
